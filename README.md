@@ -1,4 +1,4 @@
-As a **Senior Platform Engineer at Rabbit**, I build the **Internal Developer Platform (IDP)** and the **golden paths** our engineers use to ship to production. I treat it as a product: self-service, secure by default, and easy for any team to pick up and ship with quickly.
+As a **Senior Platform Engineer at Rabbit 🐰**, I build the **Internal Developer Platform (IDP)** and the **golden paths** our engineers use to ship to production. I treat it as a product: self-service, secure by default, and easy for any team to pick up and ship with quickly.
 
 At Rabbit 🐰 I have:
 
@@ -9,7 +9,7 @@ At Rabbit 🐰 I have:
 * Standardized the delivery pipeline on GitHub Actions, Docker, Helm, ArgoCD, and Terraform. I added DevSecOps gates: Trivy image scanning, SonarQube SAST, and HashiCorp Vault with automatic secret rotation.
 * Set up full-stack observability with Datadog (dashboards, SLOs, alerting, incident response), plus EFK and Loki for logging.
 
-Outside Rabbit, I do platform, SRE, and security operations for several organizations:
+Outside Rabbit 🐰, I do platform, SRE, and security operations for several organizations:
 
 * **Stakpak** (acquired by **Vercel** in 2026): contributed to an open-source autonomous AI DevOps agent, one of the first of its kind.
 * **CyberTalents / SimulationLabs**: managing AKS and EKS, running a Wazuh SIEM, and rolling out Cloudflare Zero Trust across several organizations.
